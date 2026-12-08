@@ -1,9 +1,0 @@
-description: "Density for Swift: mass per volume, per area and per length, as kinds of quantity."
-topics:
-  - primitives
-  - quantity
-  - physics
-homepage: "https://rule.codes"
-readme:
-  family: E
-class: atom
