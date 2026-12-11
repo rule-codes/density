@@ -1,4 +1,3 @@
-/// Density: how much mass a volume holds, stored in kilograms per cubic metre.
 public enum Density {}
 
 extension Density: Quantity.Kind {
@@ -6,6 +5,5 @@ extension Density: Quantity.Kind {
 }
 
 extension Density {
-    /// An amount of density, its scalar in kilograms per cubic metre.
     public typealias Value<Scalar> = Tagged<Density, Scalar>
 }

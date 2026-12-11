@@ -1,5 +1,4 @@
 extension Density {
-    /// Surface density: how much mass an area of a plate or membrane holds, stored in kilograms per square metre.
     public enum Surface {}
 }
 
@@ -8,6 +7,5 @@ extension Density.Surface: Quantity.Kind {
 }
 
 extension Density.Surface {
-    /// An amount of this kind, its scalar in kilograms per square metre.
     public typealias Value<Scalar> = Tagged<Density.Surface, Scalar>
 }

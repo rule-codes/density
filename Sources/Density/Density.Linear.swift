@@ -1,5 +1,4 @@
 extension Density {
-    /// Linear density: how much mass a length of a string or bar holds, stored in kilograms per metre.
     public enum Linear {}
 }
 
@@ -8,6 +7,5 @@ extension Density.Linear: Quantity.Kind {
 }
 
 extension Density.Linear {
-    /// An amount of this kind, its scalar in kilograms per metre.
     public typealias Value<Scalar> = Tagged<Density.Linear, Scalar>
 }
