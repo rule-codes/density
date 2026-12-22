@@ -1,12 +1,35 @@
 # density
 
-Use this package when a value is density: how much mass a volume holds. Start from `Density`, a kind of quantity of quantity, and make an amount with `Density.amount(_:)`; it is a `Density.Value<Scalar>`, a `Tagged<Density, Scalar>`.
+Use this package when a value is density: how much mass a volume holds.
 
-## Laws
+Class: atom.
 
-- An amount of density is stored in kilograms per cubic metre, the coherent SI unit, and is laid out exactly as its scalar.
-- Its dimension is length: -3, mass: 1 (exponents of the base dimensions).
-- Amounts of density add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- `Density.Surface` is surface density: how much mass an area of a plate or membrane holds, in kilograms per square metre, of dimension length: -2, mass: 1.
-- `Density.Linear` is linear density: how much mass a length of a string or bar holds, in kilograms per metre, of dimension length: -1, mass: 1.
-- A mass over a volume is a density, over an area a surface density, over a length a linear density; each times its extent is the mass again.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/density", branch: "main")`
+- `.product(name: "Density", package: "density")`
+
+## Products
+
+- `Density` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Density
+
+- `Density` (enum)
+- `Density.Linear` (enum)
+- `Density.Linear.Value` (typealias)
+- `Density.Surface` (enum)
+- `Density.Surface.Value` (typealias)
+- `Density.Value` (typealias)
