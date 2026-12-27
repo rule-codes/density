@@ -15,10 +15,10 @@ extension `Density Tests` {
     }
 
     @Suite struct `A density is a mass over a volume, an area or a length` {
-        @Test func `Their dimensions balance`() {
-            #expect(Density.dimension == Mass.dimension / Space::Space.Volume<Space.Physical>.dimension)
-            #expect(Density.Surface.dimension == Mass.dimension / Space::Space.Area<Space.Physical>.dimension)
-            #expect(Density.Linear.dimension == Mass.dimension / Space::Space.Measure<1, Space.Physical>.dimension)
+        @Test func `Their dimensions balance`() throws {
+            #expect(try Density.dimension == Mass.dimension / Space::Space.Volume<Space.Physical>.dimension)
+            #expect(try Density.Surface.dimension == Mass.dimension / Space::Space.Area<Space.Physical>.dimension)
+            #expect(try Density.Linear.dimension == Mass.dimension / Space::Space.Measure<1, Space.Physical>.dimension)
         }
 
         @Test func `A mass over each extent, and back`() {
